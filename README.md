@@ -2,6 +2,8 @@
 
 MCP server with cognitive-science-based memory decay and consolidation for AI agents.
 
+![Demo](demo.gif)
+
 ## Features
 
 - **ACT-R + FadeMem decay**: Memories weaken over time based on cognitive science models
